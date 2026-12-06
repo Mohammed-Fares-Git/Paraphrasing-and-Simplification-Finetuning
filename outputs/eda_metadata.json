@@ -1,0 +1,30 @@
+{
+  "eda_completed_at": "2026-10-25T23:50:46.232449",
+  "config": {
+    "dataset_id": "CATIE-AQ/frenchPARAPHRASE",
+    "random_seed": 42,
+    "semantic_sample_n": 5000,
+    "lexical_sample_n": 10000,
+    "langdetect_sample_n": 3000,
+    "tfidf_max_features": 20000,
+    "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_batch": 256,
+    "min_word_count": 3,
+    "max_word_count": 100,
+    "min_len_ratio": 0.5,
+    "max_len_ratio": 2.0,
+    "low_sem_sim_thresh": 0.6,
+    "output_root": "outputs"
+  },
+  "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "lexical_sample_n": 10000,
+  "semantic_sample_n": 5000,
+  "total_rows": 251753,
+  "source_col": "sentence",
+  "target_col": "paraphrase",
+  "output_files": {
+    "report": "outputs\\final_eda_report.txt",
+    "log": "outputs\\logs\\eda.log",
+    "suspicion_table": "outputs\\tables\\integrated_suspicion.csv"
+  }
+}

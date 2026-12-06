@@ -1,0 +1,14 @@
+{
+  "dataset_id": "CATIE-AQ/frenchPARAPHRASE",
+  "primary_split": "train",
+  "total_rows": 251753,
+  "columns": [
+    "sentence",
+    "paraphrase",
+    "dataset"
+  ],
+  "source_col": "sentence",
+  "target_col": "paraphrase",
+  "dup_rows": 0,
+  "timestamp": "2026-10-25T23:37:36.250276"
+}

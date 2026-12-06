@@ -1,0 +1,21 @@
+sentence,paraphrase,sem_cosine,jaccard_sim,tfidf_cosine,len_ratio,edit_sim,rouge1,n_flags
+Je le soupçonnais depuis longtemps.,Je le suspectais depuis un bon moment.,0.87753475,0.3333333333333333,0.4764763697781582,0.7142857142857143,0.5789473684210527,0.4615384615384615,0
+Trêve de tergiversations !,Assez de tergiversations !,0.7818535,0.6,0.21100813660891768,1.0,0.8076923076923077,0.5714285714285715,0
+Qu'est ce que tu as fait cette semaine?,Qu'as-tu fait le week-end ?,0.74415827,0.08333333333333333,0.1997320261237463,1.6,0.41025641025641024,0.5,1
+C'est vous la professeur.,C'est vous la chef.,0.6472943,0.6,0.5356006876541869,1.0,0.64,0.8000000000000002,0
+Attendez-vous quelqu'un ?,Tu attends quelque chose ?,0.9442507,0.14285714285714285,0.0,0.6,0.3076923076923077,0.0,0
+J'ai acheté ça pour toi.,J'ai acheté ceci pour vous.,0.9914359,0.42857142857142855,0.5438538778041702,1.0,0.7407407407407407,0.6666666666666666,0
+"C'est un client régulier ici, dans les bistrots.",C'est un client régulier des bars et des pubs du coin.,0.7506572,0.2857142857142857,0.5288054886356766,0.7272727272727273,0.6296296296296297,0.5217391304347826,0
+Jeanne regarda ta fleur.,Jeanne regarda votre fleur.,0.9930694,0.6,0.7064308464535671,1.0,0.8518518518518519,0.75,0
+Ça me gratte de partout.,Mon corps me démange de partout.,0.592562,0.375,0.4980964903418646,0.8333333333333334,0.5625,0.5,1
+"La lueur du crépuscule se reflétait sur les eaux calmes de la rivière, transformant la nature environnante en un tableau aux couleurs envoûtantes.","Au moment où le crépuscule éclairait délicatement l'environnement, un paysage féerique et multicolore prenait forme, offrant ainsi un reflet pittoresque de la rivière calme, tel un tableau splendide.",0.877826,0.11904761904761904,0.17526492894818407,0.8214285714285714,0.3065326633165829,0.26666666666666666,0
+Il n'y avait personne en vue.,Elle était esseulée.,0.3405582,0.0,0.0,2.0,0.3793103448275862,0.0,1
+Qui va s'occuper du bébé ?,Qui s'occupera du bébé ?,0.9947208,0.5714285714285714,0.6782984205464052,1.2,0.8461538461538461,0.7692307692307692,1
+Tu devrais étudier davantage.,Tu dois apprendre avec encore davantage d'application.,0.6526417,0.1,0.17344139206817616,0.5714285714285714,0.35185185185185186,0.3333333333333333,0
+Regarde-moi et fais de même.,Tu n'as qu'à regarder ce que je fais.,0.72146285,0.0,0.09067649466444529,0.625,0.21621621621621623,0.125,0
+"La série raconte la vie d'Isabelle, âgée de 14 ans, et de sa mère, Barbara, avocate divorcée.","La série raconte la vie d'Isabelle, âgée de 14 ans, et de sa mère, Barbara, avocate divorcée.",1.0,1.0,1.0000000000000002,1.0,1.0,1.0,2
+Ils ont le même âge.,Ils sont du même âge.,0.996263,0.42857142857142855,0.6390494701020482,1.0,0.8571428571428572,0.6666666666666666,0
+Ils avaient des nausées.,Tu avais la nausée.,0.53063095,0.0,0.0,1.0,0.5833333333333333,0.20000000000000004,1
+Combien de temps resterez-vous ?,Depuis combien de temps est-ce que tu es ici ?,0.5579476,0.36363636363636365,0.388263992356027,0.5,0.4782608695652174,0.4,1
+Ils ne trouveront pas Tom là-bas.,Ils ne trouverons pas Tom là.,0.99403673,0.5,0.7675873502071046,1.0,0.8484848484848485,0.7692307692307692,0
+"La nuit suivante, Delirious mit ses problèmes avec Pearce de côté pour affronter Danielson.","La nuit suivante, Delirious régla ses problèmes avec Pearce pour lancer un défi à Danielson.",0.9507425,0.5263157894736842,0.7184938413517038,0.9333333333333333,0.7282608695652174,0.6666666666666667,0

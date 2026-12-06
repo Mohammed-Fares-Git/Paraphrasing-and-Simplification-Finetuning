@@ -1,0 +1,35 @@
+2026-10-26 18:22:30 | INFO     | ======================================================================
+2026-10-26 18:22:30 | INFO     | PREPROCESSING STARTED — 2026-10-26T18:22:30.846384
+2026-10-26 18:22:30 | INFO     | Config: {"dataset_id": "CATIE-AQ/frenchPARAPHRASE", "source_col": "sentence", "target_col": "paraphrase", "random_seed": 42, "sim_high_thresh": 0.75, "sim_low_thresh": 0.5, "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2", "embedding_batch": 256, "semantic_sample_n": null, "toxicity_thresh": 0.5, "safety_sample_n": null, "grammar_error_thresh": 5, "grammar_ratio_thresh": 0.4, "grammar_sample_n": 2000, "tokenizer_seq2seq": "Helsinki-NLP/opus-mt-fr-fr", "tokenizer_t5": "google/mt5-small", "max_token_length": 128, "output_root": "preprocessing_outputs"}
+2026-10-26 18:22:33 | INFO     | STEP 2 — Load Dataset
+2026-10-26 18:22:33 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-10-26 18:22:33 | WARNING  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-10-26 18:22:33 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/CATIE-AQ/frenchPARAPHRASE/77a052f0febd032f57d9afee41e6180171ceda23/README.md?%2Fdatasets%2FCATIE-AQ%2FfrenchPARAPHRASE%2Fresolve%2Fmain%2FREADME.md=&etag=%22b5ae3bf2c2b852cfd77d14359a0543a6871c0c3d%22 "HTTP/1.1 200 OK"
+2026-10-26 18:22:34 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/77a052f0febd032f57d9afee41e6180171ceda23/frenchPARAPHRASE.py "HTTP/1.1 404 Not Found"
+2026-10-26 18:22:34 | INFO     | HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/CATIE-AQ/frenchPARAPHRASE/CATIE-AQ/frenchPARAPHRASE.py "HTTP/1.1 404 Not Found"
+2026-10-26 18:22:36 | INFO     | HTTP Request: GET https://huggingface.co/api/datasets/CATIE-AQ/frenchPARAPHRASE/revision/77a052f0febd032f57d9afee41e6180171ceda23 "HTTP/1.1 200 OK"
+2026-10-26 18:22:36 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/77a052f0febd032f57d9afee41e6180171ceda23/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-10-26 18:22:41 | INFO     | HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=CATIE-AQ/frenchPARAPHRASE "HTTP/1.1 200 OK"
+2026-10-26 18:22:41 | INFO     | HTTP Request: GET https://huggingface.co/api/datasets/CATIE-AQ/frenchPARAPHRASE/tree/77a052f0febd032f57d9afee41e6180171ceda23/data?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-10-26 18:22:42 | INFO     | HTTP Request: GET https://huggingface.co/api/datasets/CATIE-AQ/frenchPARAPHRASE/tree/77a052f0febd032f57d9afee41e6180171ceda23?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-10-26 18:22:43 | INFO     | Dataset loaded in 9.8 s — 251753 rows, columns: ['sentence', 'paraphrase', 'dataset']
+2026-10-26 18:22:43 | INFO     | STEP 3 — Structural Cleaning
+2026-10-26 18:22:43 | INFO     | 3-A Null removal: 251753 → 251753 rows
+2026-10-26 18:22:44 | INFO     | [AUDIT] 03a_after_null_empty_removal — 251752 rows  (−1 from previous step)
+2026-10-26 18:22:44 | INFO     | 3-E Identity removal: 2430 pairs removed
+2026-10-26 18:22:44 | INFO     | [AUDIT] 03b_after_identity_removal — 249322 rows  (−2430 from previous step)
+2026-10-26 18:23:36 | INFO     | 3-F Encoding repair done.
+2026-10-26 18:23:36 | INFO     | [AUDIT] 03c_after_encoding_repair — 249322 rows  (−0 from previous step)
+2026-10-26 18:23:36 | INFO     | STEP 4 — Exact Duplicate Removal
+2026-10-26 18:23:37 | INFO     | 4-A Removed 74 exact (src, tgt) duplicate pairs
+2026-10-26 18:23:37 | INFO     | [AUDIT] 04a_after_exact_pair_dedup — 249248 rows  (−74 from previous step)
+2026-10-26 18:23:41 | INFO     | 4-B Reversed pairs flagged: 64497
+2026-10-26 18:23:41 | INFO     | [AUDIT] 04b_after_dedup — 249248 rows  (−0 from previous step)
+2026-10-26 18:23:41 | INFO     | STEP 5 — Semantic Similarity Flagging
+2026-10-26 18:23:41 | INFO     | No device provided, using cpu
+2026-10-26 18:23:41 | INFO     | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-10-26 18:23:42 | INFO     | Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-10-26 18:23:44 | INFO     | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-10-26 18:23:44 | INFO     | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-10-26 18:23:49 | INFO     | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-10-26 18:23:50 | INFO     | Embedding model loaded in 8.6 s

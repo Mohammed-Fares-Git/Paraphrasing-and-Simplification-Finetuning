@@ -1,0 +1,79 @@
+======================================================================
+FINAL EDA REPORT — FrenchPARAPHRASE
+Generated at : 2026-10-25 23:50:40
+Dataset      : CATIE-AQ/frenchPARAPHRASE
+Random seed  : 42
+======================================================================
+
+[1] DATASET STRUCTURE AND SIZE
+  Primary split   : train
+  Total rows      : 251,753
+  Columns         : ['sentence', 'paraphrase', 'dataset', 'src_char_count', 'src_nws_count', 'src_word_count', 'tgt_char_count', 'tgt_nws_count', 'tgt_word_count', 'len_ratio']
+  Source column   : 'sentence'
+  Target column   : 'paraphrase'
+
+[2] MISSING VALUES
+  sentence: 0 nulls, 1 empty/whitespace
+  paraphrase: 0 nulls, 1 empty/whitespace
+
+[3] DUPLICATE STATISTICS
+  Exact duplicate rows         : 0
+  Duplicate source sentences   : 115,789
+  Duplicate target sentences   : 115,232
+  Duplicate (src, tgt) pairs   : 0
+  Identity pairs (src == tgt)  : 2,431
+
+[4] LENGTH DISTRIBUTIONS
+  src_word_count:
+    mean=9.1, median=6, std=11.5, min=0, max=260
+  tgt_word_count:
+    mean=9.2, median=6, std=11.8, min=0, max=363
+
+[5] LEXICAL SIMILARITY DISTRIBUTIONS (sampled)
+  edit_sim: mean=0.567, median=0.565, std=0.223
+  jaccard_sim: mean=0.347, median=0.333, std=0.239
+  tfidf_cosine: mean=0.422, median=0.415, std=0.307
+  bleu: mean=0.204, median=0.126, std=0.201
+  rouge1: mean=0.508, median=0.533, std=0.274
+  rouge2: mean=0.303, median=0.286, std=0.271
+  rougeL: mean=0.481, median=0.500, std=0.265
+
+[6] SEMANTIC SIMILARITY DISTRIBUTIONS (sampled)
+  Model : paraphrase-multilingual-MiniLM-L12-v2
+  Sample: 5,000 pairs
+  Cosine similarity: mean=0.834, median=0.918, std=0.199, min=-0.025, max=1.000
+
+[7] LANGUAGE COMPOSITION
+  Top source languages : {'fr': 2784, 'ca': 29, 'it': 20, 'en': 19, 'es': 19}
+  Language mismatches  : 314 / 3,000
+
+[8] TEXT INTEGRITY ISSUES
+  has_unusual_unicode      : src=1, tgt=0
+
+[9] SUSPICION FLAGS (integrated table)
+  flag_empty                    : 0
+  flag_identity                 : 51
+  flag_extreme_ratio            : 146
+  flag_low_sem                  : 652
+  flag_lang_mism                : 625
+  flag_short_src                : 168
+  flag_long_src                 : 22
+  flag_near_dup                 : 72
+  Rows with ≥ 1 flag: 1,360
+
+[10] LIMITATIONS
+  - Lexical and semantic metrics were computed on samples, not the full dataset.
+  - Cosine similarity is not calibrated; low scores do not guarantee bad pairs.
+  - langdetect may misclassify short French sentences.
+  - BLEU is a diagnostic tool here, not a paraphrase quality metric.
+  - NLI classifier was not run; entailment ≠ bidirectional paraphrase.
+
+[11] RECOMMENDATIONS FOR NEXT CLEANING STAGE
+  1. Remove identity pairs (src == tgt) before fine-tuning.
+  2. Inspect pairs with sem_cosine < 0.6 manually before removal.
+  3. Investigate pairs with extreme length ratios (< 0.5 or > 2.0).
+  4. Deduplicate exact (src, tgt) pairs keeping one instance.
+  5. Verify non-French sentences and decide on inclusion policy.
+  6. Handle encoding artifacts before tokenisation.
+  7. Sources with multiple targets are valid — do not remove blindly.
+======================================================================

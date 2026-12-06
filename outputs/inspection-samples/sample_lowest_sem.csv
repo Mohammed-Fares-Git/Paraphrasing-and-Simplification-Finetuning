@@ -1,0 +1,21 @@
+sentence,paraphrase,sem_cosine,jaccard_sim,tfidf_cosine,len_ratio,edit_sim,rouge1,n_flags
+La petite fille pleure.,Ils ont ri.,-0.024532402,0.0,0.0,1.3333333333333333,0.17391304347826086,0.0,1
+Celui qui dit A doit aussi dire B.,Le concert est fini.,0.0009002229,0.0,0.0,2.0,0.2647058823529411,0.0,1
+On ne peut parler de ça à quiconque.,Garde-le pour toi !,0.005809052,0.0,0.0,2.0,0.19444444444444442,0.0,1
+Veuillez le garder pour vous.,Ne parlez à personne !,0.01127878,0.0,0.0,1.0,0.27586206896551724,0.0,1
+C'est un bleu.,Il est en première année universitaire.,0.020159591,0.0,0.03963941815878288,0.5,0.23076923076923073,0.16666666666666666,1
+Ils n'étaient pas jaloux.,Je suis envié.,0.044431966,0.0,0.0,1.3333333333333333,0.19999999999999996,0.0,1
+Celui qui chasse deux lièvres à la fois n'en attrape aucun.,L'argent que j'ai est plus importante que celle que j'avais.,0.050653346,0.0,0.0,1.1,0.18333333333333335,0.0,1
+Je ne leur ai pas plu.,Il éprouve de l'antipathie à mon égard.,0.05741988,0.0,0.0,0.8571428571428571,0.2564102564102564,0.0,1
+C'est un électron libre.,Elle est très imprévisible.,0.057590835,0.0,0.05490974880304531,1.0,0.33333333333333337,0.1818181818181818,1
+Il se mit à pleurer.,Ils ont souri.,0.067017674,0.0,0.0,1.6666666666666667,0.44999999999999996,0.0,1
+On ne peut pas avoir les deux.,Plutôt un moineau aujourd'hui qu'une outarde demain.,0.06865615,0.0,0.0,1.0,0.23076923076923073,0.0,1
+Le temps est orageux.,Il vente.,0.074592546,0.0,0.0,2.0,0.23809523809523814,0.0,2
+Quand est-ce que Tony étudie ?,Asseyons-nous sur le banc !,0.07554785,0.0,0.0,1.2,0.1333333333333333,0.0,1
+La force dans l'unité.,Celui qui chasse deux lièvres à la fois n'en attrape aucun.,0.075778864,0.07142857142857142,0.02141784205874977,0.36363636363636365,0.2033898305084746,0.11764705882352941,2
+La nécessité est mère de l'invention.,"Toi qui en a deux, lâches-en une.",0.0763523,0.0,0.0,0.8571428571428571,0.21621621621621623,0.1111111111111111,1
+C'est ton unique occasion.,Il n'y a pas d'autres options.,0.07672978,0.0,0.0,0.6666666666666666,0.2666666666666667,0.0,1
+Il boit comme un poisson.,Elle en connaît un rayon.,0.08695933,0.1111111111111111,0.024690275135933918,1.0,0.36,0.1818181818181818,1
+Pourquoi a-t-elle l'air si triste ?,Pourquoi flanches-tu ?,0.08809278,0.2857142857142857,0.2058919033241777,2.0,0.4,0.18181818181818182,1
+L'union fait la force.,On ne peut se trouver à deux endroits à la fois.,0.088875465,0.07692307692307693,0.018724858378947627,0.36363636363636365,0.22916666666666663,0.14285714285714285,2
+Il semble très content.,Elle n'a pas l'air très heureuse.,0.08928703,0.1111111111111111,0.10315788512595168,0.6666666666666666,0.33333333333333337,0.2857142857142857,1

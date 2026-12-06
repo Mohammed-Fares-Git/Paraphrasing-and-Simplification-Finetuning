@@ -1,0 +1,117 @@
+2026-10-25 23:35:38 | INFO     | ======================================================================
+2026-10-25 23:35:38 | INFO     | EDA STARTED — 2026-10-25T23:35:38.039826
+2026-10-25 23:35:38 | INFO     | Config: {"dataset_id": "CATIE-AQ/frenchPARAPHRASE", "random_seed": 42, "semantic_sample_n": 5000, "lexical_sample_n": 10000, "langdetect_sample_n": 3000, "tfidf_max_features": 20000, "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2", "embedding_batch": 256, "min_word_count": 3, "max_word_count": 100, "min_len_ratio": 0.5, "max_len_ratio": 2.0, "low_sem_sim_thresh": 0.6, "output_root": "outputs"}
+2026-10-25 23:35:51 | INFO     | PHASE 2 — Dataset Acquisition and Structural Analysis
+2026-10-25 23:35:52 | INFO     | HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-10-25 23:35:52 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:35:52 | WARNING  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-10-25 23:35:52 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/CATIE-AQ/frenchPARAPHRASE/77a052f0febd032f57d9afee41e6180171ceda23/README.md?%2Fdatasets%2FCATIE-AQ%2FfrenchPARAPHRASE%2Fresolve%2Fmain%2FREADME.md=&etag=%22b5ae3bf2c2b852cfd77d14359a0543a6871c0c3d%22 "HTTP/1.1 200 OK"
+2026-10-25 23:35:53 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/CATIE-AQ/frenchPARAPHRASE/77a052f0febd032f57d9afee41e6180171ceda23/README.md?%2Fdatasets%2FCATIE-AQ%2FfrenchPARAPHRASE%2Fresolve%2Fmain%2FREADME.md=&etag=%22b5ae3bf2c2b852cfd77d14359a0543a6871c0c3d%22 "HTTP/1.1 200 OK"
+2026-10-25 23:35:53 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/77a052f0febd032f57d9afee41e6180171ceda23/frenchPARAPHRASE.py "HTTP/1.1 404 Not Found"
+2026-10-25 23:35:53 | INFO     | HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/CATIE-AQ/frenchPARAPHRASE/CATIE-AQ/frenchPARAPHRASE.py "HTTP/1.1 404 Not Found"
+2026-10-25 23:35:56 | INFO     | HTTP Request: GET https://huggingface.co/api/datasets/CATIE-AQ/frenchPARAPHRASE/revision/77a052f0febd032f57d9afee41e6180171ceda23 "HTTP/1.1 200 OK"
+2026-10-25 23:35:56 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/77a052f0febd032f57d9afee41e6180171ceda23/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-10-25 23:35:56 | INFO     | HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=CATIE-AQ/frenchPARAPHRASE "HTTP/1.1 200 OK"
+2026-10-25 23:35:56 | INFO     | HTTP Request: GET https://huggingface.co/api/datasets/CATIE-AQ/frenchPARAPHRASE/tree/77a052f0febd032f57d9afee41e6180171ceda23/data?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-10-25 23:35:56 | INFO     | HTTP Request: GET https://huggingface.co/api/datasets/CATIE-AQ/frenchPARAPHRASE/tree/77a052f0febd032f57d9afee41e6180171ceda23?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-10-25 23:35:57 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/77a052f0febd032f57d9afee41e6180171ceda23/dataset_infos.json "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:35:57 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/CATIE-AQ/frenchPARAPHRASE/77a052f0febd032f57d9afee41e6180171ceda23/dataset_infos.json?%2Fdatasets%2FCATIE-AQ%2FfrenchPARAPHRASE%2Fresolve%2F77a052f0febd032f57d9afee41e6180171ceda23%2Fdataset_infos.json=&etag=%224973774386cd87129fd73773248563b411625d99%22 "HTTP/1.1 200 OK"
+2026-10-25 23:35:57 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/CATIE-AQ/frenchPARAPHRASE/77a052f0febd032f57d9afee41e6180171ceda23/dataset_infos.json?%2Fdatasets%2FCATIE-AQ%2FfrenchPARAPHRASE%2Fresolve%2F77a052f0febd032f57d9afee41e6180171ceda23%2Fdataset_infos.json=&etag=%224973774386cd87129fd73773248563b411625d99%22 "HTTP/1.1 200 OK"
+2026-10-25 23:35:57 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/77a052f0febd032f57d9afee41e6180171ceda23/data/train-00000-of-00001.parquet "HTTP/1.1 302 Found"
+2026-10-25 23:35:58 | INFO     | HTTP Request: GET https://huggingface.co/api/datasets/CATIE-AQ/frenchPARAPHRASE/xet-read-token/77a052f0febd032f57d9afee41e6180171ceda23 "HTTP/1.1 200 OK"
+2026-10-25 23:36:03 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/77a052f0febd032f57d9afee41e6180171ceda23/data/validation-00000-of-00001.parquet "HTTP/1.1 302 Found"
+2026-10-25 23:36:04 | INFO     | HTTP Request: HEAD https://huggingface.co/datasets/CATIE-AQ/frenchPARAPHRASE/resolve/77a052f0febd032f57d9afee41e6180171ceda23/data/test-00000-of-00001.parquet "HTTP/1.1 302 Found"
+2026-10-25 23:36:06 | INFO     | Dataset loaded in 14.7 s
+2026-10-25 23:36:11 | INFO     | Split train        — 251753 rows, columns: ['sentence', 'paraphrase', 'dataset']
+2026-10-25 23:36:11 | INFO     | Split validation   — 1857 rows, columns: ['sentence', 'paraphrase', 'dataset']
+2026-10-25 23:36:11 | INFO     | Split test         — 903 rows, columns: ['sentence', 'paraphrase', 'dataset']
+2026-10-25 23:37:19 | INFO     | Source column: sentence | Target column: paraphrase
+2026-10-25 23:37:26 | INFO     | Missing values: {'sentence': 0, 'paraphrase': 0, 'dataset': 0}
+2026-10-25 23:37:32 | INFO     | Exact duplicate rows: 0 (0.00%)
+2026-10-25 23:37:32 | INFO     | Dup src: 115789 | Dup tgt: 115232 | Dup pairs: 0
+2026-10-25 23:37:36 | INFO     | Identity pairs: 2431 | Reversed pairs: 66881
+2026-10-25 23:37:41 | INFO     | PHASE 3 — Sentence Length Analysis
+2026-10-25 23:37:50 | INFO     | Length statistics saved.
+2026-10-25 23:37:54 | INFO     | Figure saved → outputs\figures\hist_char_counts.png
+2026-10-25 23:38:03 | INFO     | Figure saved → outputs\figures\hist_word_counts.png
+2026-10-25 23:38:08 | INFO     | Figure saved → outputs\figures\boxplot_word_counts.png
+2026-10-25 23:38:13 | INFO     | Figure saved → outputs\figures\scatter_src_tgt_word_count.png
+2026-10-25 23:38:21 | INFO     | Figure saved → outputs\figures\hist_len_ratio.png
+2026-10-25 23:38:25 | INFO     | Short src: 8563 | Long src: 965 | Extreme ratio: 6501
+2026-10-25 23:38:28 | INFO     | PHASE 4 — Duplicate and Near-Duplicate Analysis
+2026-10-25 23:38:29 | INFO     | Duplicate stats: {'dup_rows': 0, 'dup_src': 115789, 'dup_tgt': 115232, 'dup_src_tgt_pair': 0, 'identity_pairs': 2431}
+2026-10-25 23:38:40 | INFO     | Near-dup sample=2000, punct_near=27, edit_sim=0.571, jaccard=0.349
+2026-10-25 23:38:55 | INFO     | Figure saved → outputs\figures\near_dup_similarity.png
+2026-10-25 23:40:35 | INFO     | PHASE 5 — Lexical Similarity Analysis
+2026-10-25 23:41:09 | INFO     | Using default tokenizer.
+2026-10-25 23:41:17 | INFO     | Lexical stats saved. Sample n=10000
+2026-10-25 23:41:26 | INFO     | Figure saved → outputs\figures\lex_metric_distributions.png
+2026-10-25 23:41:47 | INFO     | Figure saved → outputs\figures\lex_corr_matrix.png
+2026-10-25 23:42:32 | INFO     | PHASE 6 — Semantic Similarity Analysis
+2026-10-25 23:42:32 | INFO     | No device provided, using cpu
+2026-10-25 23:42:32 | INFO     | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-10-25 23:42:32 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:42:32 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/modules.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fmodules.json=&etag=%22f7640f94e81bb7f4f04daf1668850b38763a13d9%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:32 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/modules.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fmodules.json=&etag=%22f7640f94e81bb7f4f04daf1668850b38763a13d9%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:32 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:42:32 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/config_sentence_transformers.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fconfig_sentence_transformers.json=&etag=%22b974b349cb2d419ada11181750a733ff82f291ad%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:32 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/config_sentence_transformers.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fconfig_sentence_transformers.json=&etag=%22b974b349cb2d419ada11181750a733ff82f291ad%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:32 | INFO     | Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-10-25 23:42:33 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:42:33 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/README.md?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2FREADME.md=&etag=%226bedb7f3622d56b7020f33ab93f6996d33242043%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:33 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/README.md?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2FREADME.md=&etag=%226bedb7f3622d56b7020f33ab93f6996d33242043%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:33 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:42:33 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/sentence_bert_config.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fsentence_bert_config.json=&etag=%225fd10429389515d3e5cccdeda08cae5fea1ae82e%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:33 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/sentence_bert_config.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fsentence_bert_config.json=&etag=%225fd10429389515d3e5cccdeda08cae5fea1ae82e%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:33 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-10-25 23:42:33 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:42:33 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/config.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fconfig.json=&etag=%22c06d5b49495f044e6380e68a60538be17a6bd5d1%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:34 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/config.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fconfig.json=&etag=%22c06d5b49495f044e6380e68a60538be17a6bd5d1%22 "HTTP/1.1 200 OK"
+2026-10-25 23:42:34 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/model.safetensors "HTTP/1.1 302 Found"
+2026-10-25 23:42:34 | INFO     | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/xet-read-token/e8f8c211226b894fcb81acc59f3b34ba3efd5f42 "HTTP/1.1 200 OK"
+2026-10-25 23:43:19 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/processor_config.json "HTTP/1.1 404 Not Found"
+2026-10-25 23:43:19 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-10-25 23:43:19 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-10-25 23:43:19 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:43:19 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/tokenizer_config.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Ftokenizer_config.json=&etag=%223c1b565ae10a15a1d0c31096f834af2fd9359e91%22 "HTTP/1.1 200 OK"
+2026-10-25 23:43:20 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/tokenizer_config.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Ftokenizer_config.json=&etag=%223c1b565ae10a15a1d0c31096f834af2fd9359e91%22 "HTTP/1.1 200 OK"
+2026-10-25 23:43:20 | INFO     | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-10-25 23:43:20 | INFO     | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-10-25 23:43:20 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/tokenizer.json "HTTP/1.1 302 Found"
+2026-10-25 23:43:22 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/tokenizer.model "HTTP/1.1 404 Not Found"
+2026-10-25 23:43:22 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-10-25 23:43:22 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:43:23 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/special_tokens_map.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fspecial_tokens_map.json=&etag=%222ea7ad0e45a9d1d1591782ba7e29a703d0758831%22 "HTTP/1.1 200 OK"
+2026-10-25 23:43:23 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/special_tokens_map.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2Fspecial_tokens_map.json=&etag=%222ea7ad0e45a9d1d1591782ba7e29a703d0758831%22 "HTTP/1.1 200 OK"
+2026-10-25 23:43:23 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-10-25 23:43:29 | INFO     | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-10-25 23:43:30 | INFO     | HTTP Request: HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-10-25 23:43:30 | INFO     | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/1_Pooling%2Fconfig.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2F1_Pooling%2Fconfig.json=&etag=%22d1514c3162bbe87b343f565fadc62e6c06f04f03%22 "HTTP/1.1 200 OK"
+2026-10-25 23:43:30 | INFO     | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/1_Pooling%2Fconfig.json?%2Fsentence-transformers%2Fparaphrase-multilingual-MiniLM-L12-v2%2Fresolve%2Fe8f8c211226b894fcb81acc59f3b34ba3efd5f42%2F1_Pooling%2Fconfig.json=&etag=%22d1514c3162bbe87b343f565fadc62e6c06f04f03%22 "HTTP/1.1 200 OK"
+2026-10-25 23:43:30 | INFO     | Embedding model loaded in 58.5 s  |  model: paraphrase-multilingual-MiniLM-L12-v2
+2026-10-25 23:44:56 | INFO     | Embeddings computed in 66.8 s  (n=5000, batch=256)
+2026-10-25 23:45:14 | INFO     | Semantic stats: mean=0.834, median=0.918, std=0.199, min=-0.025, max=1.000
+2026-10-25 23:45:16 | INFO     | Figure saved → outputs\figures\semantic_cosine_distribution.png
+2026-10-25 23:46:13 | INFO     | PHASE 7 — Language Identification and Text Integrity
+2026-10-25 23:46:58 | INFO     | Language detection done. Mismatches: 314/3000
+2026-10-25 23:47:31 | INFO     | Figure saved → outputs\figures\language_distribution.png
+2026-10-25 23:47:40 | INFO     | Text integrity checks done on 5000 rows
+2026-10-25 23:48:01 | INFO     | PHASE 8 — Relationships Between EDA Metrics
+2026-10-25 23:48:17 | INFO     | Figure saved → outputs\figures\corr_matrix_all.png
+2026-10-25 23:48:27 | INFO     | Figure saved → outputs\figures\scatter_metric_relationships.png
+2026-10-25 23:48:46 | INFO     | PHASE 9 — Optional Pretrained Paraphrase Classifier
+2026-10-25 23:48:46 | INFO     | NLI classifier skipped (USE_NLI=False).
+2026-10-25 23:48:48 | INFO     | PHASE 10 — Integrated Suspicion Analysis
+2026-10-25 23:50:35 | INFO     | PHASE 11 — Manual Inspection Samples
+2026-10-25 23:50:35 | INFO     | Sample exported: outputs\inspection-samples\sample_random.csv (20 rows)
+2026-10-25 23:50:35 | INFO     | Sample exported: outputs\inspection-samples\sample_lowest_sem.csv (20 rows)
+2026-10-25 23:50:35 | INFO     | Sample exported: outputs\inspection-samples\sample_highest_sem.csv (20 rows)
+2026-10-25 23:50:35 | INFO     | Sample exported: outputs\inspection-samples\sample_lowest_lex.csv (20 rows)
+2026-10-25 23:50:35 | INFO     | Sample exported: outputs\inspection-samples\sample_highest_lex.csv (20 rows)
+2026-10-25 23:50:35 | INFO     | Sample exported: outputs\inspection-samples\sample_extreme_ratio.csv (20 rows)
+2026-10-25 23:50:35 | INFO     | Sample exported: outputs\inspection-samples\sample_high_lex_low_sem.csv (11 rows)
+2026-10-25 23:50:35 | INFO     | Sample exported: outputs\inspection-samples\sample_low_lex_high_sem.csv (20 rows)
+2026-10-25 23:50:40 | INFO     | PHASE 12 — Final EDA Report
+2026-10-25 23:50:41 | INFO     | Final report saved to outputs\final_eda_report.txt
+2026-10-25 23:50:41 | INFO     | ======================================================================
+2026-10-25 23:50:41 | INFO     | EDA COMPLETED — 2026-10-25T23:50:41.541857
